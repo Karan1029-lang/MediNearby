@@ -241,3 +241,8 @@ git push -u origin main
 - **Stock endpoints fixed:** the frontend now calls
   `PATCH /api/medicines/<id>/stock` (it used to send POST, which the server
   rejected).
+
+## Team Contributions
+
+- **Karan Goyal (Karan1029-lang)**, repository owner, added the complete MediNearby Flask application, frontend templates, README and .gitignore on main.
+- **Aatam Anubhav Kawatra (aatamanubhav07)**, collaborator, added the authentication module (app/security/auth.py), database seeding module (app/database/seed.py), requirements.txt and tests package, and the documentation/CI integration through this Pull Request.
