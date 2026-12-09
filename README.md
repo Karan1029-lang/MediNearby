@@ -246,3 +246,4 @@ git push -u origin main
 
 - **Karan Goyal (Karan1029-lang)**, repository owner, added the complete MediNearby Flask application, frontend templates, README and .gitignore on main.
 - **Aatam Anubhav Kawatra (aatamanubhav07)**, collaborator, added the authentication module (app/security/auth.py), database seeding module (app/database/seed.py), requirements.txt and tests package, and the documentation/CI integration through this Pull Request.
+Conflict exercise: line added by member B.
